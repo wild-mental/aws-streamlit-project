@@ -6,8 +6,8 @@
             "Principal": "*",
             "Action": "s3:*",
             "Resource": [
-                "{BUCKET_NAME}",
-                "{BUCKET_NAME}/*"
+                "{BUCKET_ARN}",
+                "{BUCKET_ARN}/*"
             ],
             "Condition": {
                 "StringEquals": {
@@ -24,8 +24,8 @@
             },
             "Action": "s3:*",
             "Resource": [
-                "{BUCKET_NAME}",
-                "{BUCKET_NAME}/*"
+                "{BUCKET_ARN}",
+                "{BUCKET_ARN}/*"
             ]
         },
         {
@@ -33,8 +33,8 @@
             "Principal": "*",
             "Action": "s3:*",
             "Resource": [
-                "{BUCKET_NAME}",
-                "{BUCKET_NAME}/*"
+                "{BUCKET_ARN}",
+                "{BUCKET_ARN}/*"
             ],
             "Condition": {
                 "StringNotEquals": {
